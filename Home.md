@@ -18,6 +18,7 @@ implement linear SVM method using scikit library
 
 ## question-3
 comparing the results
+the accuracy, precision, f-measure, recall values are compared for both the naive bayes method and linear svm method.
 ![](https://github.com/mouryapraharsha/python-icp4/blob/master/document%20file/document%20file/3rd.jpeg)
 
 
