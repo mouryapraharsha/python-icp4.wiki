@@ -5,7 +5,7 @@ Welcome to the python-icp4 wiki!
 
 question-1
 implement naive bayes method using the scikit-learn
-https://github.com/mouryapraharsha/python-icp4/blob/master/document%20file/document%20file/1st.jpeg
+![](https://github.com/mouryapraharsha/python-icp4/blob/master/document%20file/document%20file/1st.jpeg)
 result
 https://github.com/mouryapraharsha/python-icp4/blob/master/document%20file/document%20file/5.JPG
 
